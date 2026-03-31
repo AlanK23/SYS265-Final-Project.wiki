@@ -8,4 +8,4 @@
 
 ## Tools Used:
 
-* [Canva (Network Diagram)](www.canva.com)
+* [Canva (Network Diagram)](https://canva.link/vgsadw82j40mt9w)
