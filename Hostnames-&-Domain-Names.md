@@ -3,4 +3,4 @@ VM Hostnames Go Here:
 
 ---------------------
 Domain Name:
-- project.local
+- groupa1.local
