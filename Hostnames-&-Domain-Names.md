@@ -3,4 +3,4 @@ VM Hostnames Go Here:
 
 ---------------------
 Domain Name:
-- groupa1.local
+- GroupA1.local
