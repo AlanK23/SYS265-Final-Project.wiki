@@ -9,3 +9,6 @@ LAN:
 
 wks01-project
 - 172.16.1.100
+
+wks02-project
+- 172.16.1.101
