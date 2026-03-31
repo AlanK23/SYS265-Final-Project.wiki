@@ -10,5 +10,5 @@ LAN:
 wks01-GroupA1
 - 172.16.1.100
 
-wks02-GroupA2
+wks02-GroupA1
 - 172.16.1.101
