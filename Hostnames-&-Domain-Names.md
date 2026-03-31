@@ -1,5 +1,6 @@
 VM Hostnames Go Here:
-- w01-GroupA1 = wks01-project
+- w01-GroupA1 = wks01-GroupA1
+- w02-GroupA1 = wks02-GroupA1
 
 ---------------------
 Domain Name:
