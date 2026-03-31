@@ -7,8 +7,8 @@ Upstream Gateway:
 LAN:
 - 172.16.1.2
 
-wks01-project
+wks01-GroupA1
 - 172.16.1.100
 
-wks02-project
+wks02-GroupA2
 - 172.16.1.101
