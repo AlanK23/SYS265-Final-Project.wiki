@@ -1,6 +1,6 @@
 # GroupA1
 --- 
-## 🌐 Domain
+## Domain
  
 > **`GroupA1.local`**
  
