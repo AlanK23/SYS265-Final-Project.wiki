@@ -1,0 +1,5 @@
+- dc01 and dc02 need a domain specified
+- mgmt01 needs to be set up
+- domain user needs to be specified
+- adds needs to be 'redundant'
+- need internet (see Issues tab)
