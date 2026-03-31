@@ -1,4 +1,4 @@
-# GroupA1
+# Group A1
 --- 
 ## Domain
  
