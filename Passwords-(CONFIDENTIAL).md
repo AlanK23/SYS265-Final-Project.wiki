@@ -23,5 +23,9 @@
 - User: GroupA1-adm
 - Password: GroupA1!
 
+**MGMT_01 Admin User:**
+- User: Administrator
+- Password: GroupA1!
+
 ## Dc01 Creds
 - GroupA1!
