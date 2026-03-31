@@ -1,18 +1,24 @@
-PFSENSE Web Configurator Password:
+## PfSense 
+
+**PFSENSE Web Configurator Password:**
 - GroupA1!
 
-Wks01 Local User:
+## Wks01 Users
+
+**Wks01 Local User:**
 - User: GroupA1-loc
 - Password: GroupA1!
 
-Wks01 Admin User:
+**Wks01 Admin User:**
 - User: GroupA1-adm
 - Password: GroupA1!
 
-Wks02 Local User:
+## Wks02 Users
+
+**Wks02 Local User:**
 - User: GroupA1-loc
 - Password: GroupA1!
 
-Wks02 Admin User:
+**Wks02 Admin User:**
 - User: GroupA1-adm
 - Password: GroupA1!
