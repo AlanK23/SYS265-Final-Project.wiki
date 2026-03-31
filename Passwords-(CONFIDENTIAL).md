@@ -22,3 +22,6 @@
 **Wks02 Admin User:**
 - User: GroupA1-adm
 - Password: GroupA1!
+
+## Dc01 Creds
+- GroupA1!
