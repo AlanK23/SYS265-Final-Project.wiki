@@ -6,3 +6,6 @@ Upstream Gateway:
 
 LAN:
 - 172.16.1.2
+
+wks01-project
+- 172.16.1.100
