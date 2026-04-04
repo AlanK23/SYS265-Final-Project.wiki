@@ -27,5 +27,8 @@
 - User: Administrator
 - Password: GroupA1!
 
+**Safe Mode Admin Password**
+- Password: GroupA1!
+
 ## Dc01 Creds
 - GroupA1!
