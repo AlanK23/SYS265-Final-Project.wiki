@@ -30,5 +30,9 @@
 **Safe Mode Admin Password**
 - Password: GroupA1!
 
+Domain Admin
+GroupA1-adm
+k7MkLM2#@11W2
+
 ## Dc01 Creds
 - GroupA1!
