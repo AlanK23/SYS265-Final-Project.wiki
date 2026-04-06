@@ -15,5 +15,4 @@
 
 * **Milestone 1**
 
-<img width="758" height="667" alt="image" src="https://github.com/user-attachments/assets/1c0b6d8b-7b75-44f5-8be8-c15bd555806f" />
-
+<img width="724" height="671" alt="image" src="https://github.com/user-attachments/assets/0e154f6a-42a0-42b2-97fa-59357afe9149" />
