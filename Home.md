@@ -9,3 +9,11 @@
 ## Tools Used:
 
 * [Canva (Network Diagram)](https://canva.link/vgsadw82j40mt9w)
+
+
+## Network Diagrams
+
+* Milestone 1
+
+<img width="758" height="667" alt="image" src="https://github.com/user-attachments/assets/1c0b6d8b-7b75-44f5-8be8-c15bd555806f" />
+
