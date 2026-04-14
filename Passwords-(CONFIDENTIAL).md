@@ -38,11 +38,9 @@
 - User: Admin
 - Password: GroupA1!
 
-Domain Admin
+Domain Admin (dc02)
 GroupA1-adm
 k7MkLM2#@11W2
 
-## Dc01 Creds
-- GroupA1!
 
 
