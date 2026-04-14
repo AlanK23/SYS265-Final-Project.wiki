@@ -34,6 +34,10 @@
 - User: Admin
 - Password: GroupA1!
 
+**Dhcp_02 Admin User:**
+- User: Admin
+- Password: GroupA1!
+
 Domain Admin
 GroupA1-adm
 k7MkLM2#@11W2
