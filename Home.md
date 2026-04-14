@@ -13,6 +13,5 @@
 
 ## Network Diagrams
 
-* **Milestone 1**
-
-<img width="724" height="671" alt="image" src="https://github.com/user-attachments/assets/0e154f6a-42a0-42b2-97fa-59357afe9149" />
+* **Milestone 2**
+<img width="560" height="698" alt="image" src="https://github.com/user-attachments/assets/34f37f90-f9ca-4600-9398-ceee8ca44143" />
