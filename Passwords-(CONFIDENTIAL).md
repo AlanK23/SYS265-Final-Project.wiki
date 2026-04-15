@@ -23,6 +23,8 @@
 - User: GroupA1-adm
 - Password: GroupA1!
 
+## MGMT Users
+
 **MGMT_01 Admin User:**
 - User: Administrator
 - Password: GroupA1!
@@ -34,11 +36,15 @@
 - User: Admin
 - Password: GroupA1!
 
+## DHCP Users
+
 **Dhcp_02 Admin User:**
 - User: Admin
 - Password: GroupA1!
 
-Domain Admin (dc02)
+## Domain Controller Users
+
+**Domain Admin (dc02)**
 GroupA1-adm
 k7MkLM2#@11W2
 
