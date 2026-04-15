@@ -45,8 +45,8 @@
 ## Domain Controller Users
 
 **Domain Admin (dc02)**
-GroupA1-adm
-k7MkLM2#@11W2
+- User: GroupA1-adm
+- Password: k7MkLM2#@11W2
 
 
 
