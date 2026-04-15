@@ -17,7 +17,7 @@
 | `dc02-GroupA1` | `dc02-GroupA1` | Domain Controller |
 | `mgmt01-GroupA1` | `mgmt01-GroupA1` | Server/Environment Controller |
 | `mgmt02-GroupA1` | `mgmt02-GroupA1` | Ansible/Network Management |
-| `util01-GroupA1` | `util01-GroupA1` | Utility |
+| `util01-GroupA1` | `util01-GroupA1` | Hold Deploy Applications |
 | `dhcp01-GroupA1` | `dhcp01-GroupA1` | Redundant DHCP Server |
 | `dhcp02-GroupA1` | `dhcp02-GroupA1` | Redundant DHCP Server |
  
