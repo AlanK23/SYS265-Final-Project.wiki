@@ -15,4 +15,9 @@
 | `fw01-GroupA1` | `fw01-GroupA1` | Firewall |
 | `dc01-GroupA1` | `dc01-GroupA1` | Domain Controller |
 | `dc02-GroupA1` | `dc02-GroupA1` | Domain Controller |
+| `mgmt01-GroupA1` | `mgmt01-GroupA1` | Server/Environment Controller |
+| `mgmt02-GroupA1` | `mgmt02-GroupA1` | Ansible/Network Management |
+| `util01-GroupA1` | `util01-GroupA1` | Utility |
+| `dhcp01-GroupA1` | `dhcp01-GroupA1` | Redundant DHCP Server |
+| `dhcp02-GroupA1` | `dhcp02-GroupA1` | Redundant DHCP Server |
  
