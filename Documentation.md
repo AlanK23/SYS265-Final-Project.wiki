@@ -13,6 +13,6 @@
 
 
 
-
+### Use Ansible to add a new Linux local user can be an SSH user or one with a password.
 
 ### Use Ansible to add a new Windows domain user.
