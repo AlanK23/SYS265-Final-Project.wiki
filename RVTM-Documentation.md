@@ -79,6 +79,7 @@
 |---|---|---|
 | REQ-01 | Redundant DHCP must work | `dhcp-lease-list` |
 
+(CAN ALSO BE CHECKED BY TURNING OFF ONE DHCP MACHINE AND RUNNING "ipconfig /release ipconfig /renew")
 ## Requirement Mapping
 
 | Task | Requirement |
