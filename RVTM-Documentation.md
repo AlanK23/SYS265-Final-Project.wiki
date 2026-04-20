@@ -59,3 +59,15 @@
 | Allow SSH through UFW | REQ-03 |
 | Rate limit SSH | REQ-04 |
 | Configure sudoers | REQ-05 |
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+## Util is domain joined
+
+| Req ID | Requirement | Command/Evidence |
+|---|---|---|
+| REQ-01 | Util must be domain joined | `realm list` |
+
+## Requirement Mapping
+
+| Task | Requirement |
+|---|---|
+| Join domain | REQ-01 |
