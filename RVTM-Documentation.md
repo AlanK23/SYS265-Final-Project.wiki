@@ -15,7 +15,7 @@
 
 <img width="697" height="547" alt="image" src="https://github.com/user-attachments/assets/bb3e8222-b510-46dd-8857-295205a3cbed" />
 
-* **This shows that our new DHCP address (which is the IP of DHCP02-GroupA1 is now 172.16.1.18**
+* **This shows that our new DHCP address (which is the IP of DHCP02-GroupA1) is now 172.16.1.18**
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### MGMT2 will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
