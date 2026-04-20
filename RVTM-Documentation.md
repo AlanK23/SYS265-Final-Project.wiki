@@ -41,7 +41,7 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### Use Ansible to add a new Windows domain user.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-### Ansible Controller (mgmt02) and nodes are configured and communicate via ansible command
+# Ansible Controller (mgmt02) and nodes are configured and communicate via ansible command
 
 | Req ID | Requirement | Command/Evidence |
 |---|---|---|
@@ -51,7 +51,7 @@
 | REQ-04 | SSH must be rate limited via UFW | `ufw status numbered` |
 | REQ-05 | Admin must have NOPASSWD sudo | `sudo -l -U Admin` |
 
-## **Requirement Mapping**
+### **Requirement Mapping**
 
 | Task | Requirement |
 |---|---|
@@ -60,27 +60,27 @@
 | Rate limit SSH | REQ-04 |
 | Configure sudoers | REQ-05 |
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-## Util is domain joined
+# Util is domain joined
 
 | Req ID | Requirement | Command/Evidence |
 |---|---|---|
 | REQ-01 | Util must be domain joined | `realm list` |
 
-## Requirement Mapping
+### Requirement Mapping
 
 | Task | Requirement |
 |---|---|
 | Join domain | REQ-01 |
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Redundant DHCP works
+# Redundant DHCP works
 
 | Req ID | Requirement | Command/Evidence |
 |---|---|---|
 | REQ-01 | Redundant DHCP must work | `dhcp-lease-list` |
 
 (CAN ALSO BE CHECKED BY TURNING OFF ONE DHCP MACHINE AND RUNNING "ipconfig /release ipconfig /renew")
-## Requirement Mapping
+### Requirement Mapping
 
 | Task | Requirement |
 |---|---|
