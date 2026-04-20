@@ -3,6 +3,19 @@
 ### Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or 2 and ipconfig/release and /renew from W1.
+
+* Before turning off DHCP01
+* To confirm that DHCP is there on WKS01
+
+<img width="738" height="674" alt="image" src="https://github.com/user-attachments/assets/dc1310e5-26af-4575-9b18-c4e9e55432c9" />
+
+* After turning off DHCP01
+
+<img width="591" height="407" alt="image" src="https://github.com/user-attachments/assets/c00f0452-cb08-4851-9ba6-215888adf2fd" />
+
+<img width="697" height="547" alt="image" src="https://github.com/user-attachments/assets/bb3e8222-b510-46dd-8857-295205a3cbed" />
+
+* This shows that our new DHCP address (which is the IP of DHCP02-GroupA1 is now 172.16.1.18
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### MGMT2 will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
