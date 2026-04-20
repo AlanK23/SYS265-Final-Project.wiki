@@ -51,7 +51,7 @@
 | REQ-04 | SSH must be rate limited via UFW | `ufw status numbered` |
 | REQ-05 | Admin must have NOPASSWD sudo | `sudo -l -U Admin` |
 
-* **Requirement Mapping**
+## **Requirement Mapping**
 
 | Task | Requirement |
 |---|---|
