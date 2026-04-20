@@ -40,3 +40,23 @@
 ### Use Ansible to add a new Linux local user can be an SSH user or one with a password.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### Use Ansible to add a new Windows domain user.
+
+### Ansible Controller (mgmt02) and nodes are configured and communicate via ansible command
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+| Req ID | Requirement | Command/Evidence |
+|---|---|---|
+| REQ-01 | UFW must be enabled | `ufw status` |
+| REQ-02 | Default policy must be deny | `ufw status verbose` |
+| REQ-03 | SSH (port 22) must be allowed | `nmap -p 22 <host>` |
+| REQ-04 | SSH must be rate limited via UFW | `ufw status numbered` |
+| REQ-05 | Admin must have NOPASSWD sudo | `sudo -l -U Admin` |
+
+## Requirement Mapping
+
+| Task | Requirement |
+|---|---|
+| Enable UFW | REQ-01, REQ-02 |
+| Allow SSH through UFW | REQ-03 |
+| Rate limit SSH | REQ-04 |
+| Configure sudoers | REQ-05 |
