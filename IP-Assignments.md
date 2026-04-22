@@ -18,7 +18,7 @@
 | `dc01-GroupA1` | `dc01-GroupA1` |
 | `dc02-GroupA1` | `dc02-GroupA1` |
 | `util-GroupA1` | `util01-GroupA1` |
- 
+| `docker-GroupA1` | `docker01-GroupA1` | 
 ---
  
 ## Network Addressing
