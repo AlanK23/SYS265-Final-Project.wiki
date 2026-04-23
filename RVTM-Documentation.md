@@ -86,3 +86,37 @@
 |---|---|
 | Configure redundant DHCP | REQ-01 |
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+# Corporate Wallpaper GPO - RTVM
+
+## Requirements
+
+| Req ID | Requirement | Command/Evidence |
+|--------|-------------|------------------|
+| REQ-01 | Corporate wallpaper GPO applies to domain-joined workstations | Log in as domain user, verify wallpaper is set. `gpresult /r` shows "Corporate Wallpaper Policy" under Applied GPOs. |
+| REQ-02 | Wallpaper image accessible via NETLOGON share | `dir \\dc01-GroupA1.GroupA1.local\NETLOGON\corpwallpaper.jpg` |
+| REQ-03 | Workstation is domain-joined | `(Get-WmiObject Win32_ComputerSystem).Domain` returns `GroupA1.local` |
+
+## Requirement Mapping
+
+| Task | Requirement |
+|------|-------------|
+| Configure Corporate Wallpaper GPO | REQ-01 |
+| Place wallpaper in NETLOGON share | REQ-02 |
+| Domain-join workstation | REQ-03 |
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+## Requirements
+
+| Req ID | Requirement | Command/Evidence |
+|--------|-------------|------------------|
+| REQ-01 | Remote Desktop enabled via GPO on domain workstations | `gpresult /r` shows "Remote Desktop" under Applied GPOs |
+| REQ-02 | RDP connection succeeds to workstation | `mstsc /v:WKS01-GROUPA1` or `Test-NetConnection <target> -Port 3389` |
+| REQ-03 | RDP port 3389 open on target machine | `Test-NetConnection <target> -Port 3389` returns `TcpTestSucceeded: True` |
+
+## Requirement Mapping
+
+| Task | Requirement |
+|------|-------------|
+| Configure Remote Desktop GPO | REQ-01 |
+| Test RDP connectivity | REQ-02 |
+| Verify firewall allows RDP | REQ-03 |
