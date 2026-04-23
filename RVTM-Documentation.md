@@ -125,7 +125,7 @@
 | Verify firewall allows RDP | REQ-03 |
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-# User Profiles and Home Directories DFS - RTVM
+# User Profiles and Home Directories DFS
 
 ## Requirements
 
@@ -146,3 +146,22 @@
 | Link GPO to Workstations OU | REQ-03 |
 | Enable loopback processing | REQ-04 |
 | Create and share DFS folders on MGMT01 | REQ-05 |
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+# DFS 
+
+## Requirements
+
+| Req ID | Requirement | Command/Evidence |
+|--------|-------------|------------------|
+| REQ-01 | DFS Namespace role installed | `Get-WindowsFeature FS-DFS-Namespace` shows Installed |
+| REQ-02 | DFS namespace exists and is online | `Get-DfsnRoot -Domain GroupA1.local` shows `\\GroupA1.local\UserData` Online |
+| REQ-03 | DFS share accessible from workstations | `dir \\MGMT01-GroupA1.GroupA1.local\UserData` shows HomeDir and Profiles |
+
+## Requirement Mapping
+
+| Task | Requirement |
+|------|-------------|
+| Install DFS Namespace role | REQ-01 |
+| Create DFS namespace | REQ-02 |
+| Verify DFS accessibility | REQ-03 |
