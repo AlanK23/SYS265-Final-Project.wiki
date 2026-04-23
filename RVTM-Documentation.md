@@ -53,11 +53,55 @@
 | Domain-join Linux system | REQ-09 |
 | Verify all systems in AD | REQ-10 |
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-### Create an AD security group called linux-admins. Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements).
+# Linux Admins Sudo Access
+
+## Requirements
+
+| Req ID | Requirement | Command/Evidence |
+|--------|-------------|------------------|
+| REQ-01 | AD security group `linux-admins` exists | `Get-ADGroup linux-admins` |
+| REQ-02 | Linux system joined to domain | `realm list` shows `GroupA1.local` |
+| REQ-03 | linux-admins group members can SSH to Linux system | `ssh <user>@<linux-host>` succeeds with domain credentials |
+| REQ-04 | linux-admins group members can sudo to root | `sudo whoami` returns `root` when logged in as a linux-admins member |
+| REQ-05 | Sudoers config grants linux-admins root access | `cat /etc/sudoers.d/linux-admins` shows `%linux-admins ALL=(ALL) ALL` |
+| REQ-06 | linux-admins group has at least one member | `Get-ADGroupMember linux-admins` returns members |
+
+## Requirement Mapping
+
+| Task | Requirement |
+|------|-------------|
+| Create linux-admins AD security group | REQ-01 |
+| Join Linux system to domain | REQ-02 |
+| Configure SSSD/realm for AD authentication | REQ-03 |
+| Configure sudoers for linux-admins | REQ-04, REQ-05 |
+| Add users to linux-admins group | REQ-06 |
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!)
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-### Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another.
+# Remote Desktop Between Workstations
+
+## Requirements
+
+| Req ID | Requirement | Command/Evidence |
+|--------|-------------|------------------|
+| REQ-01 | Remote Desktop GPO exists and is linked to Workstations OU | `gpresult /r` shows "Remote Desktop" under Applied GPOs on both WKS01 and WKS02 |
+| REQ-02 | Remote Desktop enabled on WKS01 | `(Get-ItemProperty 'HKLM:\SYSTEM\CurrentControlSet\Control\Terminal Server').fDenyTSConnections` returns `0` |
+| REQ-03 | Remote Desktop enabled on WKS02 | `(Get-ItemProperty 'HKLM:\SYSTEM\CurrentControlSet\Control\Terminal Server').fDenyTSConnections` returns `0` |
+| REQ-04 | RDP port 3389 open on WKS01 | `Test-NetConnection WKS01-GROUPA1 -Port 3389` returns `TcpTestSucceeded: True` |
+| REQ-05 | RDP port 3389 open on WKS02 | `Test-NetConnection WKS02-GROUPA1 -Port 3389` returns `TcpTestSucceeded: True` |
+| REQ-06 | RDP from WKS01 to WKS02 succeeds | `mstsc /v:WKS02-GROUPA1` connects successfully |
+| REQ-07 | RDP from WKS02 to WKS01 succeeds | `mstsc /v:WKS01-GROUPA1` connects successfully |
+| REQ-08 | Firewall rule allows inbound RDP via GPO | GPO contains Windows Firewall inbound rule allowing TCP 3389 |
+
+## Requirement Mapping
+
+| Task | Requirement |
+|------|-------------|
+| Create and link Remote Desktop GPO | REQ-01 |
+| Enable Remote Desktop via GPO | REQ-02, REQ-03 |
+| Configure firewall rule for RDP | REQ-04, REQ-05, REQ-08 |
+| Test RDP WKS01 → WKS02 | REQ-06 |
+| Test RDP WKS02 → WKS01 | REQ-07 |
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
