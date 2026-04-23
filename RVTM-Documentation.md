@@ -21,7 +21,37 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### Util will be a system that you can provision with a new application via MGMT2 and Ansible. It can also be used to assist in meeting other requirements. Deploy an application that has not been covered in class to util, using an Ansible playbook.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-### MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure. Your domain should be your groupname.local. Join all Windows systems to the domain and at least one of your Linux systems.
+# Active Directory Infrastructure
+
+## Requirements
+
+| Req ID | Requirement | Command/Evidence |
+|--------|-------------|------------------|
+| REQ-01 | Domain `GroupA1.local` exists and is functional | `Get-ADDomain` returns `GroupA1.local` |
+| REQ-02 | DC01 is a domain controller | `Get-ADDomainController -Identity DC01-GROUPA1` |
+| REQ-03 | DC02 is a domain controller | `Get-ADDomainController -Identity DC02-GROUPA1` |
+| REQ-04 | MGMT01 joined to domain | `(Get-WmiObject Win32_ComputerSystem).Domain` returns `GroupA1.local` on MGMT01 |
+| REQ-05 | DFS1 joined to domain | `(Get-WmiObject Win32_ComputerSystem).Domain` returns `GroupA1.local` on DFS1 |
+| REQ-06 | DFS2 joined to domain | `(Get-WmiObject Win32_ComputerSystem).Domain` returns `GroupA1.local` on DFS2 |
+| REQ-07 | WKS01 joined to domain | `(Get-WmiObject Win32_ComputerSystem).Domain` returns `GroupA1.local` on WKS01 |
+| REQ-08 | WKS02 joined to domain | `(Get-WmiObject Win32_ComputerSystem).Domain` returns `GroupA1.local` on WKS02 |
+| REQ-09 | At least one Linux system joined to domain | `realm list` shows `GroupA1.local` or `adcli info GroupA1.local` succeeds |
+| REQ-10 | All systems visible in AD | `Get-ADComputer -Filter * \| Select Name, DistinguishedName` shows all systems |
+
+## Requirement Mapping
+
+| Task | Requirement |
+|------|-------------|
+| Create AD domain | REQ-01 |
+| Promote DC01 | REQ-02 |
+| Promote DC02 | REQ-03 |
+| Domain-join MGMT01 | REQ-04 |
+| Domain-join DFS1 | REQ-05 |
+| Domain-join DFS2 | REQ-06 |
+| Domain-join WKS01 | REQ-07 |
+| Domain-join WKS02 | REQ-08 |
+| Domain-join Linux system | REQ-09 |
+| Verify all systems in AD | REQ-10 |
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### Create an AD security group called linux-admins. Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements).
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
