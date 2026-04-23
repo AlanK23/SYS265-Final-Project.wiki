@@ -105,6 +105,9 @@
 | Domain-join workstation | REQ-03 |
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+# Remote Desktop 
+
 ## Requirements
 
 | Req ID | Requirement | Command/Evidence |
@@ -120,3 +123,26 @@
 | Configure Remote Desktop GPO | REQ-01 |
 | Test RDP connectivity | REQ-02 |
 | Verify firewall allows RDP | REQ-03 |
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+# User Profiles and Home Directories DFS - RTVM
+
+## Requirements
+
+| Req ID | Requirement | Command/Evidence |
+|--------|-------------|------------------|
+| REQ-01 | Roaming profile path set via GPO to DFS share | `gpresult /r \| Select-String "Roaming"` shows `\\MGMT01-GroupA1.GroupA1.local\UserData\Profiles\<username>.V6` |
+| REQ-02 | Folder Redirection (Documents) set via GPO to DFS share | `(Get-ItemProperty 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders').Personal` shows `\\MGMT01-GroupA1.GroupA1.local\UserData\HomeDir\<username>\Documents` |
+| REQ-03 | GPO applies to both WKS01 and WKS02 | `gpresult /r` on both workstations shows "User Profiles DFS" under Applied GPOs |
+| REQ-04 | Loopback processing enabled for user policies on workstation OU | Computer Config → Admin Templates → System → Group Policy → Configure user Group Policy loopback processing mode → Enabled (Merge) |
+| REQ-05 | DFS share accessible from workstations | `dir \\MGMT01-GroupA1.GroupA1.local\UserData\HomeDir` succeeds |
+
+## Requirement Mapping
+
+| Task | Requirement |
+|------|-------------|
+| Configure roaming profile path GPO | REQ-01 |
+| Configure Folder Redirection GPO | REQ-02 |
+| Link GPO to Workstations OU | REQ-03 |
+| Enable loopback processing | REQ-04 |
+| Create and share DFS folders on MGMT01 | REQ-05 |
