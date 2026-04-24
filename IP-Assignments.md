@@ -50,8 +50,8 @@
 | `mgmt02-GroupA1` | `172.16.1.15` |
 | `util01-GroupA1` | `172.16.1.16` |
 | `docker01-GroupA1` | `172.16.1.17` |
-| `dhcp01-GroupA1` | `172.16.1.18` |
-| `dhcp02-GroupA1` | `172.16.1.
-| `dfs01-GroupA1` |
-| `dfs02-GroupA1` |
+| `dhcp01-GroupA1` | `172.16.1.51` |
+| `dhcp02-GroupA1` | `172.16.1.52` | 
+| `dfs01-GroupA1` | `172.16.1.78` |
+| `dfs02-GroupA1` | `172.16.1.79` |
 ---
