@@ -20,4 +20,7 @@
 | `util01-GroupA1` | `util01-GroupA1` | Hold Deployed Applications |
 | `dhcp01-GroupA1` | `dhcp01-GroupA1` | Redundant DHCP Server |
 | `dhcp02-GroupA1` | `dhcp02-GroupA1` | Redundant DHCP Server |
+| `docker01-GroupA1` | `docker01-GroupA1` | Docker |
+| `dfs01-GroupA1` | `dfs01-GroupA1` | Domain File Server |
+| `dfs02-GroupA1` | `dfs02-GroupA1` | Domain File Server |
  
