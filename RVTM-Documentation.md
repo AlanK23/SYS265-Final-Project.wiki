@@ -106,6 +106,7 @@
 ### Use Ansible to install an apt-package.
 <img width="1214" height="233" alt="image" src="https://github.com/user-attachments/assets/e4db86ee-d4ed-41fc-9675-b6d505ed8f93" />
 <img width="327" height="129" alt="image" src="https://github.com/user-attachments/assets/0e5c1531-1449-49f7-98d8-8a4251463eff" />
+
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### Use Ansible to install a yum package.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
