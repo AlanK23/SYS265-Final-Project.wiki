@@ -77,6 +77,24 @@
 | Add users to linux-admins group | REQ-06 |
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!)
+
+* Installed Nginx Service to Docker with Compose!
+
+<img width="515" height="105" alt="image" src="https://github.com/user-attachments/assets/b8bc6655-e102-4ec1-8a31-63b0b89c5a8c" />
+
+* Syntax of `docker-compose.yml`
+
+<img width="750" height="187" alt="image" src="https://github.com/user-attachments/assets/09c96bd9-6ecb-449a-81cc-7a4aea750369" />
+
+* Nginx Webpage on Mgmt01
+
+<img width="1274" height="830" alt="image" src="https://github.com/user-attachments/assets/a745177f-cebc-4625-9247-4a39b08806fb" />
+
+* Syntax of Index.html
+
+<img width="1283" height="485" alt="image" src="https://github.com/user-attachments/assets/8998bcea-d2ab-403c-8bed-bb2f928d24b3" />
+
+> Note: Not my best work, but threw it together with the amateur knowledge of HTML and JS I have - Kerry
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 # Remote Desktop Between Workstations
 
