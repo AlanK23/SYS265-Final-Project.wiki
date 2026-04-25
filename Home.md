@@ -23,7 +23,7 @@
 
 ### **Milestone 3**
 
-<img width="1474" height="611" alt="image" src="https://github.com/user-attachments/assets/6ae1913a-90a1-4d26-9549-cae2c5483a3e" />
+<img width="1673" height="683" alt="image" src="https://github.com/user-attachments/assets/969cc39b-f2a4-4bc0-a531-bfbcde470754" />
 
 
 
