@@ -202,6 +202,26 @@ SeInteractiveLogonRight = *S-1-5-32-544,*S-1-5-32-548,*S-1-5-32-549,*S-1-5-32-55
 
 ### Dc02
 
+***
+
+* Below is what I did to have `testduser` be able to login
+
+<img width="1067" height="432" alt="image" src="https://github.com/user-attachments/assets/166dba56-edb6-42df-9264-ec81b5729efd" />
+
+* Inside of C:\secpolicy.cfg, edit the following line with `testduser`'s SID
+
+<img width="936" height="498" alt="image" src="https://github.com/user-attachments/assets/7cbdfcd7-f1d3-4ec4-9a96-301b2d7c45f3" />
+
+> Note: Where it says `SeInteractiveLogonRight = testduser, *S-1-5-32-544,...`, THIS IS BAD!!! The username was added as plaintext instead of SID.
+
+* Should like the following below:
+
+<img width="1227" height="341" alt="image" src="https://github.com/user-attachments/assets/bb731713-1318-4802-9b4f-150559b0f0e4" />
+
+* Re-import the policy and apply the policy
+
+<img width="967" height="217" alt="image" src="https://github.com/user-attachments/assets/fa3a725d-eae2-4c0b-99b7-97abaf003194" />
+
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 # Ansible Controller (mgmt02) and nodes are configured and communicate via ansible command
 
