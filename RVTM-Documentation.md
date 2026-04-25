@@ -127,6 +127,23 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### Use Ansible to install a yum package.
+
+* Not Possible due to having no RHEL Machines on infrastructure.
+* I had tried multiple times to manually install Yum but it doesn't work nor does writing it into the playbook work.
+* I had also tried putting a python3 interpreter into our hosts file but that also didn't work.
+
+<img width="1282" height="422" alt="image" src="https://github.com/user-attachments/assets/a4059299-709c-4859-aa5c-75beaf555b40" />
+
+<img width="1280" height="469" alt="image" src="https://github.com/user-attachments/assets/3e4bd875-45e5-456c-bd84-9f116b12683d" />
+
+<img width="1278" height="426" alt="image" src="https://github.com/user-attachments/assets/96580994-f6a2-48e8-90eb-0f37901501c0" />
+
+<img width="1276" height="410" alt="image" src="https://github.com/user-attachments/assets/a6abe0ab-94a1-4a92-b88e-730d6d43e681" />
+
+<img width="1275" height="723" alt="image" src="https://github.com/user-attachments/assets/6279aa54-3a14-47e3-b497-b2ebf2a6f488" />
+
+<img width="1281" height="454" alt="image" src="https://github.com/user-attachments/assets/5ad9d241-cd0e-4590-a8b2-e3eea0f9a1a3" />
+
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### Use Ansible to add a new Linux local user can be an SSH user or one with a password.
 <img width="955" height="277" alt="image" src="https://github.com/user-attachments/assets/10e0fa29-bc4e-4dce-a9a6-0cdddaf2f62e" />
