@@ -198,9 +198,19 @@
 ````
 SeInteractiveLogonRight = *S-1-5-32-544,*S-1-5-32-548,*S-1-5-32-549,*S-1-5-32-550,*S-1-5-32-551,*S-1-5-9,*S-1-5-21-2841205431-147945293-3029027474-1113
 ````
+
+* Re-import the new policy and apply it:
+
+````
+secedit /configure /db C:\Windows\security\local.sdb /cfg C:\secpolicy.cfg /overwrite
+gpupdate /force
+````
+
 ***
 
 ### Dc02
+
+<img width="769" height="391" alt="image" src="https://github.com/user-attachments/assets/99be2147-a921-4ced-b252-9ee101f6f87d" />
 
 ***
 
