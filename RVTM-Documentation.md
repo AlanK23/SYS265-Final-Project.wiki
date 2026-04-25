@@ -222,7 +222,7 @@ gpupdate /force
 
 <img width="936" height="498" alt="image" src="https://github.com/user-attachments/assets/7cbdfcd7-f1d3-4ec4-9a96-301b2d7c45f3" />
 
-> Note: Where it says `SeInteractiveLogonRight = testduser, *S-1-5-32-544,...`, THIS IS BAD!!! The username was added as plaintext instead of SID.
+> **Note: Where it says `SeInteractiveLogonRight = testduser, *S-1-5-32-544,...`, THIS IS BAD!!! The username was added as plaintext instead of SID.**
 
 * Should like the following below:
 
