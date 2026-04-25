@@ -2,25 +2,25 @@
 
 ### Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1.
 
-* Screenshot shows DC02 being off on Proxmox, with being able to successfully log into Wks01
+* **Screenshot shows DC02 being off on Proxmox, with being able to successfully log into Wks01**
 
 <img width="1136" height="575" alt="image" src="https://github.com/user-attachments/assets/3a6e4974-4054-4eb0-8c51-ed84da701438" />
 
 <img width="1605" height="423" alt="image" src="https://github.com/user-attachments/assets/481f50e5-c49e-40f9-8ad8-f927ac48d0da" />
 
-* Sucessful login into Wks02
+* **Sucessful login into Wks02**
 
 <img width="1410" height="695" alt="image" src="https://github.com/user-attachments/assets/0f73722f-80bc-49c0-9835-77f71e43b86b" />
 
 <img width="1476" height="505" alt="image" src="https://github.com/user-attachments/assets/a4bfb997-cd5e-4a8a-a11a-2922b9515abd" />
 
-* Successful Login into Mgmt01
+* **Successful Login into Mgmt01**
 
 <img width="1697" height="640" alt="image" src="https://github.com/user-attachments/assets/e6689f1a-2709-46aa-8f78-34cc1457aeb8" />
 
 <img width="1373" height="520" alt="image" src="https://github.com/user-attachments/assets/4627ba3c-0459-4f2b-a927-378c0592758f" />
 
-* Here is me accessing `Active Directory Users and Computers` on DC01 in Server Manager's Active Directory Domain Services
+* **Here is me accessing `Active Directory Users and Computers` on DC01 in Server Manager's Active Directory Domain Services**
 
 <img width="1495" height="737" alt="image" src="https://github.com/user-attachments/assets/1c9e430c-ac99-46e6-b41d-f73ffdc473d0" />
 
