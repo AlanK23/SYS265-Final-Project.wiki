@@ -151,6 +151,12 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### Use Ansible to add a new Windows domain user.
+
+* Playbook for this to happen
+
+<img width="1279" height="256" alt="image" src="https://github.com/user-attachments/assets/b0941947-4d66-4e28-9fff-f2e115f015f4" />
+
+
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 # Ansible Controller (mgmt02) and nodes are configured and communicate via ansible command
 
@@ -183,7 +189,6 @@
 |---|---|
 | Join domain | REQ-01 |
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-
 # Redundant DHCP works
 
 | Req ID | Requirement | Command/Evidence |
