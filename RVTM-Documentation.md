@@ -16,6 +16,9 @@
 
 * Successful Login into Mgmt01
 
+<img width="1697" height="640" alt="image" src="https://github.com/user-attachments/assets/e6689f1a-2709-46aa-8f78-34cc1457aeb8" />
+
+<img width="1373" height="520" alt="image" src="https://github.com/user-attachments/assets/4627ba3c-0459-4f2b-a927-378c0592758f" />
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or 2 and ipconfig/release and /renew from W1.
