@@ -13,4 +13,4 @@
 | 11     | Use Ansible to install an apt-package. | [11.](https://github.com/AlanK23/SYS265-Final-Project/wiki/RVTM-Documentation#use-ansible-to-install-an-apt-package) |
 | 12     | Use Ansible to install a yum package. | [12.](https://github.com/AlanK23/SYS265-Final-Project/wiki/RVTM-Documentation#use-ansible-to-install-a-yum-package) |
 | 13     | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [13.](https://github.com/AlanK23/SYS265-Final-Project/wiki/RVTM-Documentation#use-ansible-to-add-a-new-linux-local-user-can-be-an-ssh-user-or-one-with-a-password) |
-| 14     | Use Ansible to add a new Windows domain user. | 14. |
+| 14     | Use Ansible to add a new Windows domain user. | [14.](https://github.com/AlanK23/SYS265-Final-Project/wiki/RVTM-Documentation#use-ansible-to-add-a-new-windows-domain-user)|
