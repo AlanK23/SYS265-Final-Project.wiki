@@ -22,7 +22,7 @@
 
 * Here is me accessing `Active Directory Users and Computers` on DC01 in Server Manager's Active Directory Domain Services
 
-<img width="1087" height="620" alt="image" src="https://github.com/user-attachments/assets/18ec6ae7-f616-4e5e-ba85-592fefa31e13" />
+<img width="1495" height="737" alt="image" src="https://github.com/user-attachments/assets/1c9e430c-ac99-46e6-b41d-f73ffdc473d0" />
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or 2 and ipconfig/release and /renew from W1.
