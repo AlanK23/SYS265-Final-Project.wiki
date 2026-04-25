@@ -175,6 +175,13 @@
 
 <img width="1279" height="256" alt="image" src="https://github.com/user-attachments/assets/b0941947-4d66-4e28-9fff-f2e115f015f4" />
 
+* hosts file
+
+<img width="1279" height="516" alt="image" src="https://github.com/user-attachments/assets/343fd5fb-e5b8-4d7c-9966-36c503bd5d42" />
+
+* Dc01
+
+* Dc02
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 # Ansible Controller (mgmt02) and nodes are configured and communicate via ansible command
