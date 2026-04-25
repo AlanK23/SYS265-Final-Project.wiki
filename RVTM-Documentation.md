@@ -179,9 +179,28 @@
 
 <img width="1279" height="516" alt="image" src="https://github.com/user-attachments/assets/343fd5fb-e5b8-4d7c-9966-36c503bd5d42" />
 
-* Dc01
+### Dc01
 
-* Dc02
+<img width="553" height="143" alt="image" src="https://github.com/user-attachments/assets/3a5f1709-24dc-4393-8736-70131794b435" />
+
+***
+
+* Had to go into C:\seconfig.cfg to change the `SeInteractiveLogonRight`. The one in the screenshot is the SID for the Domain Admins.
+* I had to go in and append the SID for `testduser` in order for logons on that account to work.
+
+<img width="885" height="474" alt="image" src="https://github.com/user-attachments/assets/b6f6d9c9-6fad-47b8-bbf5-0855cb1e7e07" />
+
+* This is the SID for `testduser` (the one under `value`)
+
+<img width="795" height="132" alt="image" src="https://github.com/user-attachments/assets/f4eaf3f1-8dbe-4362-a16f-26d2937c890b" />
+
+* The final `SeInteractiveLogonRight` looked like the following:
+````
+SeInteractiveLogonRight = *S-1-5-32-544,*S-1-5-32-548,*S-1-5-32-549,*S-1-5-32-550,*S-1-5-32-551,*S-1-5-9,*S-1-5-21-2841205431-147945293-3029027474-1113
+````
+***
+
+### Dc02
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 # Ansible Controller (mgmt02) and nodes are configured and communicate via ansible command
