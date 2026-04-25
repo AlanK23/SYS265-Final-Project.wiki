@@ -1,6 +1,22 @@
 # RVTM Documentation:
 
 ### Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1.
+
+* Screenshot shows DC02 being off on Proxmox, with being able to successfully log into Wks01
+
+<img width="1136" height="575" alt="image" src="https://github.com/user-attachments/assets/3a6e4974-4054-4eb0-8c51-ed84da701438" />
+
+<img width="1605" height="423" alt="image" src="https://github.com/user-attachments/assets/481f50e5-c49e-40f9-8ad8-f927ac48d0da" />
+
+* Sucessful login into Wks02
+
+<img width="1410" height="695" alt="image" src="https://github.com/user-attachments/assets/0f73722f-80bc-49c0-9835-77f71e43b86b" />
+
+<img width="1476" height="505" alt="image" src="https://github.com/user-attachments/assets/a4bfb997-cd5e-4a8a-a11a-2922b9515abd" />
+
+* Successful Login into Mgmt01
+
+
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or 2 and ipconfig/release and /renew from W1.
 
